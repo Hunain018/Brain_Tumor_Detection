@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+ultralytics==8.4.113
+pillow==11.3.0
+numpy==2.0.2
+python-multipart==0.0.9
+pydantic==2.9.2
